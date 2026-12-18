@@ -76,7 +76,7 @@ cv.destroyAllWindows()
 
 ## Assignments
 
-See [Assignments/](Assignments/). More details are coming as assignments are added.
+See [Assignments/](Assignments/) for the list of assignments and which lectures they go with.
 
 ## Resources
 

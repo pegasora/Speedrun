@@ -52,6 +52,6 @@ Each lecture has its own folder with the slides plus any in-class code, notebook
 
 ## Assignments
 
-See [Assignments/](Assignments/). More details are coming as assignments are added.
+See [Assignments/](Assignments/) for the list of assignments and which lectures they go with.
 
 Back to [AI-Related](../).
